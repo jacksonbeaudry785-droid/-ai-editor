@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip mod
-        run: unzip -o "AI-Editor-DRAG.zip"
+        run: unzip -o "AI-Editor-DRAG2.zip"
       - name: Show mod files
         run: |
           ls -la
