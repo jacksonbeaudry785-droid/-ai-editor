@@ -6,11 +6,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip mod
-        run: unzip -o "AI-Editor-22091.zip"
+        run: unzip -o "AI-Editor-DRAG.zip"
+      - name: Show mod files
+        run: |
+          ls -la
+          cat mod.json
       - uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
+          sdk: given
+      - name: Check mod file
+        run: |
+          ls -lh build/*.geode
+          unzip -l build/*.geode
       - uses: actions/upload-artifact@v4
         with:
           name: AI-Editor-Android
           path: build/*.geode
+          if-no-files-found: error
