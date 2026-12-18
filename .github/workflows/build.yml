@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip mod
-        run: unzip -o "AI-Editor-Android-Build (1).zip"
+        run: unzip -o "AI-Editor-22091.zip"
       - uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
